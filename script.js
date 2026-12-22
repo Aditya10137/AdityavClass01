@@ -1,4 +1,5 @@
- // ===== HAMBURGER MENU =====
+// === Welcome to Aditya vClass ==== 
+// ===== HAMBURGER MENU =====
 
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
