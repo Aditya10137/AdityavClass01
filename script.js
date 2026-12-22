@@ -1,1 +1,1 @@
-let alert("Hello");
+ alert("Hello");
