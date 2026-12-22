@@ -18,7 +18,7 @@ body{
 /* Header */
 header{
   background: #ffffff;
-  position: sticky;
+  position: relative;
   top:0;
   z-index: 1000;
   box-shadow: 0.2px 15px #333;
@@ -146,7 +146,7 @@ margin-bottom: 25px;
 /* Search */
 
 .search-section{
-  padding: 30px 20px;
+  padding: 50px 40px;
   background: white;
   text-align: center;
 }
@@ -156,7 +156,7 @@ margin-bottom: 25px;
   padding: 1x 20px;
   border: 1px solid #ddd;
   border-radius: 30px;
-  font-size: 16px;
+  font-size: 26px;
   outline: none;
 }
 
