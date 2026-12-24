@@ -1,7 +1,7 @@
 // === Welcome to Aditya vClass ==== 
 // ===== HAMBURGER MENU =====
 
-const menuBtn = document.getElementById("menuBtn");
+const menuBtn = document.getElementById("navMenu");
 const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", function () {
@@ -11,7 +11,7 @@ menuBtn.addEventListener("click", function () {
     if (navLinks.classList.contains("active")) {
         menuBtn.textContent = "✕";
     } else {
-        menuBtn.textContent = "☰";
+        menuBtn.textContent = "&#9776";
     }
 
 });
