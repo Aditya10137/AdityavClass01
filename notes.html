@@ -4,10 +4,288 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BCA Notes</title>
+
+  <!-- CSS -->
+
+  <style>
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial,sans-serif;
+}
+
+body{
+  background: #f4f6fb;
+  color: #222;
+}
+
+header{
+  background: #1e56a9;
+  color: #fff;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+header h1{
+  font-size: 27px;
+}
+
+header p{
+  margin-top: 8px;
+  color: #cbd5ef;
+}
+
+.container{
+  width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.search-box{
+  width: 100%;
+  padding: 12px;
+  border: 1px solid green;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 16px;
+}
+
+select{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 22px;
+  border: 1px solid red;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+.section-title{
+  margin-bottom: 15px;
+  color: #172554;
+}
+
+.notes-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card{
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000010;
+  transition: 0.3s;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px #00000018;
+}
+
+.card h3{
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.card p{
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.btn{
+  display: inline-block;
+  background: #2563eb;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn:hover{
+  background-color: #1d4ed8;
+}
+
+.empty{
+  text-align: center;
+  padding: 22px;
+  display: none;
+  color: #777;
+}
+footer{
+  text-align: center;
+  padding: 25px;
+  margin-top: 35px;
+  background: #172554;
+  color: #fff;
+}
+  </style>
 </head>
 <body>
-  <h1>Aditya vClass</h1>
-  <p>
-  <p><a href=""></a>C Language</p>
+  <header>
+    <h1>Aditya vClass</h1>
+  <p>BCA Study Material & Notes</p>
+  </header>
+  
+  <div class="container">
+      <input type="text"
+      id="search"
+      class="search-box"
+      placeholder="Search subject or notes...">
+
+      <select id="semester">
+        <option value="all">All Semester</option>
+        <option value="1">Semester 1</option>
+        <option value="2">Semester 2</option>
+        <option value="3">Semester 3</option>
+        <option value="4">Semester 4</option>
+        <option value="5">Semester 5</option>
+        <option value="6">Semester 6</option>
+      </select>
+
+      <h2 class="section-title">📓 BCA Notes</h2>
+
+      <div class="notes-grid" id="notesGrid">
+
+        <!-- Semester 1 -->
+         <div class="card" data-sem="1">
+          <h3> Computer of Fundamentals</h3>
+          <p>Semester 1 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <div class="card" data-sem="2">
+          <h3>Mathematic </h3>
+          <p>Semester 1 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <div class="card" data-sem="3">
+          <h3>C Programming </h3>
+          <p>Semester 1 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+        <!-- Semester 2 -->
+          <div class="card" data-sem="2">
+          <h3>Digital Electronic </h3>
+          <p> Semester 2 | Notes pdf</p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <div class="card" data-sem="2">
+          <h3> Data Structure</h3>
+          <p> Semester 2 | Notes pdf</p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <!-- Semester 3 -->
+
+          <div class="card" data-sem="3">
+          <h3>OOP in C++ </h3>
+          <p>Semester 3 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <div class="card" data-sem="3">
+          <h3>Web Technology </h3>
+          <p>Semester 3 | HTML, CSS & JavaScript </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+          <div class="card" data-sem="3">
+          <h3>Busimness Communication </h3>
+          <p>Semester 3 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <div class="card" data-sem="3">
+          <h3>Computer Organization </h3>
+          <p>Semester 3 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+          <div class="card" data-sem="3">
+          <h3>Universal Human Values & Professional Ethics </h3>
+          <p>Semester 3 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <!-- Semester 4 -->
+
+          <div class="card" data-sem="4">
+          <h3>DBMS </h3>
+          <p>Semester 4 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <div class="card" data-sem="4">
+          <h3>Java Programmming </h3>
+          <p>Semester 4 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+          <div class="card" data-sem="4">
+          <h3>Technical Communication </h3>
+          <p>Semester 4 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+
+         <div class="card" data-sem="4">
+          <h3>Operating System </h3>
+          <p>Semester 4 | Notes pdf </p>
+          <a href="" class="btn" target="_blank">Open Notes</a>
+         </div>
+      </div>
+
+      <dic class="empty" id="empty">No Notes Found</dic>
+  </div>
+
+  <footer>
+    <p>© 2026 Aditya vClass | BCA Study Materials NEP 2020</p>
+  </footer>
+
+
+  <!-- Scripting -->
+  <script>
+    const search = document.getElementById("search");
+    const semester= document.getElementById("semester");
+    const cards = document.querySelectorAll(".card");
+    const empty = document.getElementById("empty");
+
+    function filterNotes() {
+      let searchValue = search.value.toLowerCase();
+
+      let semValue = semester.value;
+      let visible = 0;
+
+      cards.forEach(card => {
+        let subject = card.innerText.toLowerCase();
+        let sem = card.dataset.sem;
+
+        let matchSearch = subject.includes(searchValue);
+        let matchSemester = semValue === "all" || sem === semValue;
+
+        if(matchSearch && matchSemester)
+      {
+        card.style.display = "block";
+        visible++;
+      }
+      else{
+        card.style.display = "none";
+      }
+      });
+
+    empty.style.display = visible === 0 ? "block" : "none";
+    }
+
+    search.addEventListener("input".filterNotes);
+    semester.addEventListener("change,filterNotes");
+
+  </script>
 </body>
 </html>
