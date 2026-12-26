@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video</title>
+
+  <!-- CSS -->
+  <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body{
+        font-family: Arial,sans-serif;
+        background: #f2f4f8;
+        color: #222;
+    }
+
+    header{
+      background: #646363;
+      color: #fff;
+      text-align: center;
+      padding: 22px;
+    }
+
+    header h2{
+      margin-bottom: 10px;
+    }
+
+    .container{
+      width: 90%;
+      max-width: 900px;
+      margin: 25px auto;
+    }
+
+    .video-card{
+      background-color: #fff;
+      padding: 18px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 2px 8px #ddd;
+    }
+
+    .video-card h3{
+      font-size: 17px;
+    }
+
+    .video-card p{
+      font-size: 13px;
+      color: gray;
+      margin-top: 6px;
+    }
+
+    .watch-btn{
+          background: #e62117;
+          color: #fff;
+          text-decoration: none;
+          padding: 10px 17px;
+          border-radius: 6px;
+          white-space: nowrap;
+    }
+
+    .watch-btn:hover{
+      background: #b71912;
+    }
+
+    footer{
+      text-align: center;
+      padding: 20px;
+      color: #fff;
+      background: rgb(10, 160, 224);
+      font-size: 20px;
+    }
+
+    @media(max-width:500px)
+    {
+      .video-card{
+        flex-direction:column;
+      align-items: flex-start;
+        }  
+
+        .watch-btn{
+          width: 100%;
+          text-align: center;
+        }
+    }
+
+    .web{
+      background: rgb(0, 174, 243);
+      color: #fff;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      font-size: 25px;
+    }
+    
+    </style>
+</head>
+
+<body>
+  <header>
+    <h2>My Video Library</h2>
+    <p>Watch Your Favorite Videos</p>
+  </header>
+
+  <div class="container" id="videoList">
+
+    <!-- HTML Video Link -->
+
+    <div class="video-card">
+      <div>
+      <h3>01. HTML Tutorial</h3>
+      <p>Learn HTML for Beginners</p>
+    </div>
+    <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- CSS Video Link -->
+
+  <div class="video-card">
+    <div>
+    <h3>02. CSS Tutorial</h3>
+    <p>Learn CSS for Beginners</p>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- JavaScript Video Link -->
+
+    <div class="video-card">
+      <div>
+    <h3>03. JavaScript Tutorial</h3>
+    <p>Learn JavaScript for Beginners</p>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- Git & GitHub -->
+
+   <div class="video-card">
+    <div>
+    <h3>04. Git & GitHub  Tutorial</h3>
+    <p>Learn Git & GitHub for Beginners</p>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- Reacts.js Frontend Development video Link -->
+    <div class="video-card">
+      <div>
+    <h3>05.React.js  Tutorial</h3>
+    <p>Learn React.js for Beginners</p>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- Backend Development -->
+   <h2 class="web"> 06. Backend Development</h2>
+    <div class="video-card">
+<div>
+    <h3>Nodes.js Tutorial</h3>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <div class="video-card">
+    <div>
+    <h3>Express.js Tutorial</h3>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- DataBase video Link -->
+<h2 class="web">07. DataBase</h2>
+<div class="video-card">
+  <div>
+    <h3>SQL </h3>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <div class="video-card">
+    <div>
+    <h3>MySQL</h3>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <div class="video-card">
+    <div>
+    <h3>MogoDB</h3>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- OOP in C++ video Link -->
+   <div class="video-card">
+    <div>
+    <h3>04. OOP in C++ Tutorial</h3>
+    <p>Learn OOP in C++ for Beginners</p>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- Java Programming Video Link -->
+   <div class="video-card">
+    <div>
+    <h3>05. Java Programming Tutorial</h3>
+    <p>Learn Java for Beginners</p>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  <!-- Python Video Link -->
+    <div class="video-card">
+      <div>
+    <h3>06. Python Tutorial</h3>
+    <p>Learn Python for Beginners</p>
+  </div>
+  <a class="watch-btn" href=" " target="_blank">▶ Watch</a>
+  </div>
+
+  </div>
+
+  <footer>© 2026 Aditya vClass | My Video Library</footer>
+
+</body>
+
+</html>
