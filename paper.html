@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=
+  , initial-scale=1.0">
+  <title>Previous Exam Paper</title>
+
+  <!-- CSS -->
+
+  <style>
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial,sans-serif;
+    }
+
+    body{
+      background: #f4f6fb;
+      color: #1708eada;
+    }
+
+    header{
+      background: #090b48;
+      color: #fff;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    header h2{
+      color: #fff;
+    }
+
+    nav a{
+      color: #fff;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .paper{
+      background: linear-gradient(120deg, #3663f7, #2563eb);
+      text-align: center;
+      padding: 55px 15px;
+      color: #fff;
+    }
+
+    .paper h1{
+      font-family: 30px;
+      margin-bottom: 12px;
+    }
+
+    .paper p{
+      color: #dbeafe;
+    }
+
+    .container{
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 15px;
+    }
+
+    .search-box{
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    input,select{
+      padding: 10px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      flex:1;
+      min-width: 130px;
+      outline: none;
+    }
+
+    .papers{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .card{
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px #00000010;
+      border: 1px solid #eee;
+    }
+
+    .card:hover{
+       border-left:6px solid blue;
+    }
+
+    .pdf-icon{
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .card h3{
+      margin-bottom: 10px;
+    }
+
+    .card p{
+      color: #666;
+      font-size: 14px;
+      margin: 7px 0 ;
+    }
+
+    .btn{
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 15px;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .btn:hover{
+      background: #1d4ed8;
+    }
+
+    .empty{
+      text-align: center;
+      padding:30px ;
+      display: none;
+    }
+
+    footer{
+      background: #172554;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media(max-width:500px){
+      header{
+        justify-content: center;
+      }
+      nav a{
+        margin: 5px;
+        font-size: 13px;
+      }
+      .paper h1{font-size: 24px;}
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Aditya vClass</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#paper">Papers</a>
+      <a href="notes.html">Notes</a>
+    </nav>
+  </header>
+
+    <section class="paper">
+      <h1>Previous Year Question Paper</h1>
+      <p>📝Prepare Better 📍 Practice More 🎯 Score Higher</p>
+    </section>
+
+    <div class="container">
+
+      <h2 class="heading">Find Your Question Paper</h2>
+
+      <div class="search-box">
+          <input type="
+          text" id="search" placeholder="Search subject...">
+
+          <select id="semester">
+              <option value="">All Semester</option>
+
+              <option value="1">1st Semester</option>
+              <option value="2">2nd Semester</option>
+              <option value="3">3rd Semester</option>
+              <option value="4">4th Semester</option>
+              <option value="5">5th Semester</option>
+              <option value="6">6th Semester</option>
+          </select>
+
+          <select id="year">
+            <option value="">All Years</option>
+
+            <option value="2026">2026</option>
+            <option value="2025"></option>
+          </select>
+      </div>
+        <h2 class="heading" id="papers">Available Papers</h2>
+
+        <div class="papers" id="paerList">
+
+          <!-- Paper 1 -->
+
+          <div class="card" data-subject="computer organization" data-sem="3rd" data-year
+          2026>
+          <div class="pdf-icon">📝</div>
+          <h3>Computer Organization</h3>
+          <p>Semester: 3rd</p>
+          <p>Year: 2026</p>
+          <p>Course: BCA</p>
+          <a href="" class="btn" target="_blank">View PDF</a>
+          <a href="" class="btn" download="co">Download</a>
+        </div>
+
+        <!-- Paper 2 -->
+
+        <div class="card" data-subject="web technology" data-sem="3rd" data-year
+          2026>
+          <div class="pdf-icon">📝</div>
+          <h3>Web Technology</h3>
+          <p>Semester: 3rd</p>
+          <p>Year: 2026</p>
+          <p>Course: BCA</p>
+          <a href="" class="btn" target="_blank">View PDF</a>
+          <a href="" class="btn" download="wt">Download</a>
+        </div>
+
+        <!-- Paper 3 -->
+
+        <div class="card" data-subject="oop in c++" data-sem="3rd" data-year
+          2026>
+          <div class="pdf-icon">📝</div>
+          <h3>OOPin C++</h3>
+          <p>Semester: 3rd</p>
+          <p>Year: 2026</p>
+          <p>Course: BCA</p>
+          <a href="" class="btn" target="_blank">View PDF</a>
+          <a href="" class="btn" download="c++">Download</a>
+        </div>
+
+        <!-- Paper 4 -->
+
+        <div class="card" data-subject="business communication" data-sem="3rd" data-year
+          2026>
+          <div class="pdf-icon">📝</div>
+          <h3>Business Communication</h3>
+          <p>Semester: 3rd</p>
+          <p>Year: 2026</p>
+          <p>Course: BCA</p>
+          <a href="" class="btn" target="_blank">View PDF</a>
+          <a href="" class="btn" download="BC">Download</a>
+        </div>
+
+        <!-- Papers 5 -->
+
+        <div class="card" data-subject="uhvpe" data-sem="3rd" data-year
+          2026>
+          <div class="pdf-icon">📝</div>
+          <h3>Univeral Human Values & Professional Ethics</h3>
+          <p>Semester: 3rd</p>
+          <p>Year: 2026</p>
+          <p>Course: BCA</p>
+          <a href="" class="btn" target="_blank">View PDF</a>
+          <a href="" class="btn" download="vhvpe">Download</a>
+        </div>
+        </div>
+
+        <div class="empty" id="empty">
+          <h3>😒 No Papers Found!</h3>
+          <p> try another search</p>
+        </div>
+    </div>
+
+    <footer id="about">
+      <h3>Aditya vClass</h3>
+      <p>© @027 All Rights Reserved</p>
+      <p>Learn Today, Lead Tomorrow</p>
+    </footer>
+
+    <!-- Scripting Language -->
+    <script>
+
+      const search = document.getElementById("search");
+      const semester = document.getElementById("semester");
+      const year = document.getElementById("year");
+
+      function filterPapers(){
+        const cards = document.querySelectorAll(".card");
+        const query = search.value.toLowerCase();
+        let count = 0;
+
+        cards.forEach(card => {
+          const subject = card.dataset.subject;
+          const sem = card.dataset.sem;
+          const yr = card.dataset.year;
+
+          const matchSearch = subject.includes(query);
+          const matchSem = !semester.value || sem === semester.value;
+
+          const matchYear = !year.value || yr === year.value;
+
+          if(matchSearch && matchSem && matchYear){
+            card.style.display = "block";
+            count++;
+          }
+          else{
+            card.style.display = "none";
+          }
+        });
+
+        document.getElementById("empty").style.display = cout === 0 ? "block" : "none";
+      }
+
+      search.addEventListener("input",filterPapers);
+      semester.addEventListener("change",filterPapers);
+      year.addEventListener("change",filterPapers);
+    </script>
+</body>
+</html>
