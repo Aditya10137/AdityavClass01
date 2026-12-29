@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  
+  <!-- CSS -->
+  <style>
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f7fb;
+      padding: 20px;
+    }
+
+    .contact{
+      max-width: 450px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgb(58, 27, 76);
+    }
+
+    h2{
+      text-align: center;
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    p{
+      text-align: center;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    input, textarea{
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 1px solid #2fdd32;
+      font-size: 15px;
+    }
+
+    textarea{
+      height: 100px;
+      resize: none;
+    }
+
+    button{
+      width: 100%;
+      padding: 12px;
+      background: #2563eb;
+      color: #ffffff;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover{
+      color:#1d4ed8;
+    }
+
+    .info{
+      text-align: center;
+      margin-top: 20px;
+      line-height: 2;
+      font-size: 14px;
+    }
+
+    .info a{
+      color: #2563eb;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="contact">
+
+      <h2>Contact Us</h2>
+      <p>Aditya vClass - Learn & Grow</p>
+
+      <form action="mailto:atozfactz001gmailcom" method="post" enctype="text/plain">
+
+          <input type="text" name="Name" placeholder="Your Name" required>
+
+          <input type="email" name="Email" placeholder="Your Email" required>
+
+          <input type="text" name="subject" placeholder="Subject" required>
+
+          <textarea name="Message" id="" placeholder="Your Message" required></textarea>
+
+          <button type="submit">Send Message</button>
+      </form>
+
+      <div class="info">
+        <p>📧Email:<a href="mailto:atoxfactz001@gmail.com">adityavclass@gmail.com</a></p>
+        <p>🔗YouTube: <a href="https://www.youtube.com\@AdityavClass">Aditya vClass</a></p>
+        <p>📚 Learn | Practice | Grow  </p>
+      </div>
+  </div>
+</body>
+</html>

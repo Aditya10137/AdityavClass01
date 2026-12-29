@@ -36,6 +36,13 @@ header p{
   color: #cbd5ef;
 }
 
+.home{
+  color: #fff;
+}
+.home:hover{
+  color: red;
+}
+
 .container{
   width: 1000px;
   margin: auto;
@@ -129,6 +136,7 @@ footer{
   <header>
     <h1>Aditya vClass</h1>
   <p>BCA Study Material & Notes</p>
+  <a class="home" href="index.html" target="_top">Home</a>
   </header>
   
   <div class="container">
@@ -283,8 +291,8 @@ footer{
     empty.style.display = visible === 0 ? "block" : "none";
     }
 
-    search.addEventListener("input".filterNotes);
-    semester.addEventListener("change,filterNotes");
+    search.addEventListener("input",filterNotes);
+    semester.addEventListener("change",filterNotes);
 
   </script>
 </body>
